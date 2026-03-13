@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jolan obejas</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&family=Caveat&family=Playfair+Display&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f4efe8;
+      overflow-x: hidden;
+      font-size: 20px;
+      font-style: oblique;
+      text-align: center;
+    }
+
+    .hero {
+      position: relative;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      margin-top: 50px;
+      
+    }
+
+    .bg-text {
+     position: absolute;
+      font-size: 150px;
+      font-weight: 900;
+      color: purple;
+      margin-left: 10px;
+      text-align: left;
+      position: relative;
+      right: 500px;
+      top: 300px;
+
+    }
+
+    .hero img {
+      width: 430px;
+      height: 500px;
+      border-radius: 5px;
+      margin-bottom: 200px;
+      
+    }
+
+    .top-text {
+      position: absolute;
+      top: 90px;
+      font-family: 'Caveat', cursive;
+      font-size: 40px;
+      color: #4a4a4a;
+      text-align: center;
+    }
+
+    .side-text {
+      position: absolute;
+      top: 135px;
+      font-family: 'Caveat', cursive;
+      font-size: 30px;
+    }
+
+    .name {
+      position: absolute;
+      bottom: 90px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 20px;
+      font-weight: 600;
+      color: #333;
+    }
+
+    .role {
+      position: absolute;
+      bottom: 60px;
+      font-size: 14px;
+      letter-spacing: 2px;
+      color: #4a4a4a;
+    }
+
+    .right {
+      position: absolute;
+      left: 1070px;
+      bottom: 1px;
+      font-size: 150px;
+      color: purple;
+    }
+
+    :root {
+      --bg: #fff0f6;
+      --accent: purple;
+      --accent-2:purple;
+      --text: #333;
+    }
+
+    .top-nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 64px;
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      z-index: 1000;
+    }
+
+    .nav-btn {
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 16px;
+      color: white;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .nav-btn:hover {
+      transform: translateY(-2px);
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+    }
+
+    main {
+      padding-top: 80px;
+      text-align: center;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    h2 {
+      padding-top: 80px;
+      font-size: 40px;
+      color:purple;
+      letter-spacing: 3px;
+    }
+
+    /* ABOUT */
+    .about-container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+      margin-top: 40px;
+    }
+
+    .about-text {
+      flex: 1;
+      max-width: 500px;
+      text-align: left;
+      font-size: 18px;
+    }
+
+    .about-img img {
+      width: 400px;
+      border-radius: 50px;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+    }
+
+    /* SKILLS */
+    .polaroid-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 50px;
+      padding: 80px 20px;
+    }
+
+    .polaroid {
+      background: white;
+      padding: 15px 15px 40px 15px;
+      width: 200px;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+      border-radius: 10px;
+      transition: 0.4s;
+      text-align: center;
+    }
+
+    .polaroid img {
+      width: 100%;
+      border-radius: 5px;
+    }
+
+    .polaroid p {
+      margin-top: 15px;
+      font-size: 18px;
+      color: purple;
+      font-weight: bold;
+    }
+
+    .polaroid:nth-child(1) { transform: rotate(-8deg); }
+    .polaroid:nth-child(2) { transform: rotate(6deg); }
+    .polaroid:nth-child(3) { transform: rotate(-5deg); }
+    .polaroid:nth-child(4) { transform: rotate(8deg); }
+
+    .polaroid:hover {
+      transform: rotate(0deg) scale(1.1);
+      z-index: 10;
+    }
+
+  </style>
+</head>
+<body>
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="top-text">adi kana man!.</div>
+    <div class="side-text">Tara pasyada kita</div>
+    <div class="bg-text">JOLAN
+    <div class="right">OBEJAS</div>
+    </div>
+    <img src="./KAPI_SR45_260118092815639.jpg" alt="JOLAN">
+    <div class="name">JOLAN OBEJAS</div>
+    <div class="role">ICT student /normal person</div>
+  </section>
+
+  <!-- NAVIGATION -->
+  <div class="top-nav">
+    <button class="nav-btn" data-target="about">About Me</button>
+    <button class="nav-btn" data-target="skills">Skills</button>
+    <button class="nav-btn" data-target="experience">Contact</button>
+  </div>
+
+  <main>
+    <!-- ABOUT SECTION -->
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="about-container">
+        <div class="about-text">
+          <p>Hi! I'm <b>jolan</b>, I’m 17 years old I’m a cheerful and curious person who loves learning new things and exploring my passions. I enjoy meeting new people and sharing experiences that make life more colorful and meaningful.</p>
+          <p>One of my favorite hobbies is dancing. I love expressing myself through movement and music, and it gives me a sense of freedom and joy. Dancing also teaches me discipline, creativity, and confidence, which I try to apply in other parts of my life..</p>
+          <p>Besides dancing, I enjoy doing makeup and cooking. Experimenting with makeup allows me to showcase my artistic side, while cooking lets me be creative in the kitchen and share delicious meals with my family and friends. These hobbies reflect my love for self-expression, creativity, and caring for others.</p>
+        </div>
+        <div class="about-img">
+          <img src="./Messenger_creation_1254493565261855.jpeg" alt="jolan">
+        </div>
+      </div>
+    </section>
+
+    <!-- skills SECTION -->
+    <section id="skills">
+      <h2>My skills and hobbie</h2>
+      <div class="polaroid-container">
+        <div class="polaroid">
+        <div class="polaroid">
+          <img src="./IMG_20260306_085503.png" alt="mlbb">
+          <p>mobile legend </p>
+        </div>
+        <div class="polaroid">
+          <img src="./IMG_20260306_085446.png" alt="volleyball">
+          <p>volleyball</p>
+        </div>
+        <div class="polaroid">
+          <img src="./IMG_20260306_085428.png" alt="cooking">
+          <p>cooking</p>
+        </div>
+
+          <p style="margin-top: 20px; font-size: 18px; color: #4a4a4a;">
+    this is all I do when im reducing my strees
+  </p>
+      </div>
+    </section>
+
+   <!-- CONTACT SECTION -->
+<section id="experience">
+  <h2>Contact Me</h2>
+  <p style="margin-bottom: 20px; font-size: 18px; color: #4a4a4a;">
+    Feel free to reach out.
+  </p>
+
+  <form style="display: flex; flex-direction: column; align-items: center; gap: 15px; max-width: 400px; margin: 0 auto;">
+    <input type="text" name="Jolan obejas" placeholder="Your Name" required style="padding: 10px; width: 100%; border-radius: 8px; border: 1px solid #ccc;">
+    <input type="email" name="email" placeholder="Your Email" required style="padding: 10px; width: 100%; border-radius: 8px; border: 1px solid #ccc;">
+    <textarea name="message" placeholder="Your Message" required style="padding: 10px; width: 100%; height: 120px; border-radius: 8px; border: 1px solid #ccc;"></textarea>
+    <button type="submit" style="padding: 10px 20px; background-color: purple white; border: none; border-radius: 8px; cursor: pointer; font-weight: bold;">Send Message</button>
+  </form>
+</section>
+  </main>
+
+  <!-- NAV SCRIPT -->
+  <script>
+    const buttons = document.querySelectorAll('.nav-btn');
+    const sections = document.querySelectorAll('main section');
+    const hero = document.querySelector('.hero');
+
+
+
+    // hide all sections initially
+    sections.forEach(sec => sec.style.display = 'none');
+
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = btn.getAttribute('data-target');
+        hero.style.display = 'none';
+        sections.forEach(sec => sec.style.display = 'none');
+        document.getElementById(target).style.display = 'block';
+      });
+    });
+
+
+  
+  </script>
+</body>
+</html>
